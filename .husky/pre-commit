@@ -1,0 +1,11 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "🔍 Checking API Divergence..."
+node detect_divergence.js
+
+echo "🧩 Generating cURL tests for KaneAI..."
+node generate_tests.js
+
+echo "🚀 Sending batch to KaneAI..."
+node trigger_kaneai.js

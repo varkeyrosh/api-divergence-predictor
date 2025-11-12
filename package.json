@@ -1,0 +1,28 @@
+{
+  "name": "api-divergence-predictor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "ajv": "^8.17.1",
+    "axios": "^1.13.2",
+    "deep-diff": "^1.0.2",
+    "express": "^5.1.0",
+    "glob": "^11.0.3",
+    "js-yaml": "^4.1.0",
+    "openapi-to-postmanv2": "^5.3.5",
+    "swagger-parser": "^10.0.3"
+  },
+  "devDependencies": {
+    "husky": "^8.0.0"
+  }
+}
